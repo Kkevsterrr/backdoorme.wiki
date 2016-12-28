@@ -53,3 +53,44 @@ ssh_port - Adds a new port for ssh.
 Windows
 
 windows - Uses msfvenom to create a windows backdoor.
+
+
+
+
+
+
+-------------------
+
+
+
+Statistics
+
+We generated a random port, ran the backdoor, saw if it worked, and repeated 1000 times. Here are the statistics:
+
+-------------
+Python final: 716/1000
+-------------
+-------------
+Perl final: 991/1000
+-------------
+-------------
+Bash final: 997/1000
+-------------
+-------------
+Sh final: 993/1000
+-------------
+-------------
+Sh2 final: 998/1000
+-------------
+-------------
+Bash2 final: 996/1000
+-------------
+-------------
+Netcat final: 658/1000
+-------------
+-------------
+x86 final: 736/1000
+-------------
+-------------
+Php final: 998/1000
+-------------
